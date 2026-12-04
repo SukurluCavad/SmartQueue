@@ -1,0 +1,7 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace SmartQueue.Application.DTOs;
+
+public record EnqueueCustomerRequest(string Name);
